@@ -2,8 +2,8 @@
 
 A one-page investor pitch for a concept: smog-season clean air for Lahore classrooms, where a school pays only for months that meet a measured target.
 
-- **Repository link:** _add after creating the repository_
-- **Live link:** _add after turning on GitHub Pages_
+- **Repository link:** https://github.com/f2024408145-ayesh/airpromise_assignment_1_group_1
+- **Live link:** https://f2024408145-ayesh.github.io/airpromise_assignment_1_group_1/
 - **Author:** M. Ayesh
 
 ## The problem
