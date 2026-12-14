@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AirPromise</title>
+<meta name="description" content="Smog-season clean air for Lahore classrooms. Schools pay only for months the sensors show it worked.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="kicker">Lahore · smog season</p>
+      <h1>AirPromise</h1>
+      <p class="promise">Cleaner classroom air, or you don't pay for that month.</p>
+      <a class="button" href="#waitlist">Join the school waitlist</a>
+    </div>
+    <div class="slip" aria-labelledby="slip-title">
+      <h2 id="slip-title">Monthly air bill <span>example, not real data</span></h2>
+      <p>Indoor PM2.5 as a share of outdoor. Before installation this room measured <b>0.90</b>.</p>
+      <label for="ratio">This month: <output id="ratio-out" for="ratio">0.50</output></label>
+      <input type="range" id="ratio" min="0.20" max="0.90" step="0.01" value="0.50">
+      <dl>
+        <div><dt>Reduction</dt><dd id="reduction">44%</dd></div>
+        <div><dt>Needed to bill</dt><dd>40%</dd></div>
+        <div><dt>School pays</dt><dd id="due">PKR 4,000</dd></div>
+      </dl>
+      <p id="verdict" class="verdict" aria-live="polite">Target met. This month is billed.</p>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="wrap">
+  <h2>The problem</h2>
+  <p class="lead">On 2 December 2026, Lahore's air quality index reached 552 and topped IQAir's ranking of major cities. Children still travel to school and sit in rooms that let that air in. Imported purifiers are priced for offices and well-off homes, and a school that buys one cannot tell whether it is working.</p>
+  <p class="src">Source: <a href="https://www.dawn.com/news/2048515/lahores-aqi-crosses-500-as-provincial-capital-tops-list-of-most-polluted-major-cities-worldwide">Dawn, 2 December 2026</a></p>
+</section>
+
+<section class="wrap">
+  <h2>Three questions that led here</h2>
+  <ol class="questions">
+    <li><h3>How might a low-fee school clean its classroom air without a large purchase?</h3><p>Build filter boxes from a fan and filter panels, and rent them by the month.</p></li>
+    <li><h3>Why would a principal trust that they work?</h3><p>Because a sensor measures the room, and the school pays nothing for a month that misses the target.</p></li>
+    <li><h3>What would make this last beyond one donation?</h3><p>A small fee per season that covers new filters, repairs and a technician.</p></li>
+  </ol>
+</section>
+
+<section class="wrap">
+  <h2>Idea, implementation, impact</h2>
+  <div class="three">
+    <article><h3>Idea</h3><p>Clean air as a measured service. Each classroom gets two filter boxes and an indoor sensor, and each school gets one outdoor sensor. The bill depends on the reading.</p></article>
+    <article><h3>Implementation</h3>
+      <ul>
+        <li>Record each room for one week before installing.</li>
+        <li>Pilot 20 classrooms in 4 low-fee private schools.</li>
+        <li>Check sensors against a reference monitor.</li>
+        <li>Visit monthly and replace filters each season.</li>
+      </ul></article>
+    <article class="impact"><h3>Impact</h3><p class="big">40%</p><p><b>Target:</b> at least 40% lower indoor-to-outdoor PM2.5 ratio during class hours, compared with each room's own starting week, across 20 pilot classrooms (about 700 children at 35 per room).</p></article>
+  </div>
+  <p class="src">Why 40% is plausible: do-it-yourself box filters cut PM2.5 by 43.3% in a <a href="https://news.asu.edu/20240607-health-and-medicine-new-research-diy-air-filters-work-better-commercial-hepa-filters">study of 53 US school classrooms</a>. Lahore's smog and buildings differ, so the pilot has to prove it here.</p>
+</section>
+
+<section class="wrap">
+  <h2>What kind of innovation is it?</h2>
+  <div class="tabs" role="tablist" aria-label="Innovation types">
+    <button role="tab" id="t-inc" aria-controls="p-inc" aria-selected="false" tabindex="-1">Incremental</button>
+    <button role="tab" id="t-rad" aria-controls="p-rad" aria-selected="false" tabindex="-1">Radical</button>
+    <button role="tab" id="t-dis" aria-controls="p-dis" aria-selected="false" tabindex="-1">Disruptive</button>
+    <button role="tab" id="t-arc" aria-controls="p-arc" aria-selected="true">Architectural ✓</button>
+  </div>
+  <div class="panel" role="tabpanel" id="p-inc" aria-labelledby="t-inc" tabindex="0" hidden><h3>Improving an existing product step by step</h3><p>Example: a quieter purifier or a longer-lasting filter. AirPromise changes how the parts are sold and checked, so this is not our tab.</p></div>
+  <div class="panel" role="tabpanel" id="p-rad" aria-labelledby="t-rad" tabindex="0" hidden><h3>A breakthrough technology</h3><p>Example: a new material that captures particles with no fan. We use ordinary fans, filters and sensors, so we cannot claim this.</p></div>
+  <div class="panel" role="tabpanel" id="p-dis" aria-labelledby="t-dis" tabindex="0" hidden><h3>A cheaper, simpler offer that starts with overlooked buyers and moves upmarket</h3><p>We could become disruptive if low-fee schools adopt us and better-funded buyers later switch from conventional purifiers. That has not happened, so we do not claim it yet.</p></div>
+  <div class="panel mine" role="tabpanel" id="p-arc" aria-labelledby="t-arc" tabindex="0"><h3>Our idea belongs here: known parts, connected in a new way</h3><p>Fans, filters and particle sensors already exist. The new part is the link between them: the sensor reading decides the bill, and the bill pays for filter care. That changes who carries the risk, from the school to us.</p></div>
+</section>
+
+<section class="wrap">
+  <h2>How the business earns money</h2>
+  <div class="flow" role="img" aria-label="Parents pay school fees to the school. The school pays AirPromise 4,000 rupees per classroom for each month that meets the target. AirPromise spends on filters, technicians, sensors and boxes, and provides filtered air and a monthly reading to the school.">
+    <div class="node">Parents<small>about PKR 115 per child per billed month</small></div>
+    <div class="arrow"><span>school fees</span></div>
+    <div class="node">School<small>PKR 4,000 per classroom, only if the month meets 40%</small></div>
+    <div class="arrow"><span>monthly fee</span></div>
+    <div class="node us">AirPromise<small>returns filtered air and a monthly reading</small></div>
+    <div class="arrow"><span>pays for</span></div>
+    <div class="node">Costs<small>filters, technician, sensors, boxes</small></div>
+  </div>
+  <div class="scroll">
+  <table>
+    <caption>One classroom, one five-month season (our estimates, to be confirmed with supplier quotes)</caption>
+    <tr><th scope="row">Fees if all 5 months meet the target</th><td>PKR 20,000</td></tr>
+    <tr><th scope="row">Filters, service and data</th><td>− PKR 12,000</td></tr>
+    <tr><th scope="row">Left to repay equipment</th><td>PKR 8,000</td></tr>
+    <tr><th scope="row">Equipment bought once (fans, sensor)</th><td>PKR 16,000</td></tr>
+    <tr><th scope="row">Seasons to repay</th><td>2</td></tr>
+  </table>
+  </div>
+  <p><b>The ask:</b> PKR 1.5 million for a one-season pilot: equipment and first filters for 20 rooms (512,000), reference testing (250,000), a technician for six months (360,000), operations and contingency (378,000).</p>
+</section>
+
+<section class="wrap">
+  <h2>Founder</h2>
+  <div class="founder">
+    <p class="role">I act as an <b>entrepreneur</b>.</p>
+    <div>
+      <p class="name">[M. Ayesh], founder</p>
+      <p>I am starting something that does not exist yet inside any organisation I work for, and I carry the risk: if a room misses its target, I lose that month's fee. An <em>intrapreneur</em> would build this inside an existing company with its money. A <em>manager</em> would run an established operation to agreed targets. My job now is to test whether schools will pay at all.</p>
+    </div>
+  </div>
+</section>
+
+<section class="wrap" id="waitlist">
+  <h2>Join the waitlist</h2>
+  <p class="note">This is a student prototype with no server. Your details are checked in your browser and are not sent or saved.</p>
+  <form id="form" novalidate>
+    <div class="field"><label for="name">M. Ayesh</label><input id="name" autocomplete="name" required><p class="error" id="name-error"></p></div>
+    <div class="field"><label for="school">School name</label><input id="school" autocomplete="organization" required><p class="error" id="school-error"></p></div>
+    <div class="field"><label for="role">Your role</label><select id="role" required><option value="">Choose one</option><option>Principal or owner</option><option>Teacher</option><option>Parent</option><option>Investor</option></select><p class="error" id="role-error"></p></div>
+    <div class="field"><label for="rooms">Number of classrooms</label><input id="rooms" type="number" inputmode="numeric" min="1" max="200" required><p class="error" id="rooms-error"></p></div>
+    <div class="field"><label for="phone">Mobile number</label><input id="phone" type="tel" autocomplete="tel" placeholder="0300 1234567" required><p class="error" id="phone-error"></p></div>
+    <div class="field"><label for="email">Email</label><input id="email" type="email" autocomplete="email" required><p class="error" id="email-error"></p></div>
+    <div class="field full"><label class="check"><input type="checkbox" id="consent" required> I agree to be contacted about the pilot.</label><p class="error" id="consent-error"></p></div>
+    <div class="full"><button class="button" type="submit">Join the waitlist</button></div>
+    <p id="status" class="full" role="status"></p>
+  </form>
+</section>
+</main>
+<footer class="wrap">AirPromise is a concept for a class project. No schools have signed up and no results have been measured.</footer>
+<script src="script.js"></script>
+</body>
+</html>
